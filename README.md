@@ -347,6 +347,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -355,6 +356,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,4 +365,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
+## Hamiltonian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 <!---LeetCode Topics End-->
