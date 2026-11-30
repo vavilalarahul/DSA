@@ -340,3 +340,27 @@
 ### `mvn package` then `java -jar target/myapp.jar` — Builds and runs the executable JAR.
 ### WAR structure — Create `src/main/webapp/WEB-INF/web.xml` and set `<packaging>war</packaging>` in `pom.xml`.
 ### `mvn package` (WAR) — Generates `target/mywebapp.war`, which is deployed on a Tomcat server.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+<!---LeetCode Topics End-->
