@@ -352,10 +352,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -374,4 +376,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 <!---LeetCode Topics End-->
