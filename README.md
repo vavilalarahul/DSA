@@ -346,6 +346,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 | [2305-fair-distribution-of-cookies](https://github.com/vavilalarahul/DSA/tree/main/2305-fair-distribution-of-cookies/) | Medium |
@@ -357,6 +358,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0077-combinations](https://github.com/vavilalarahul/DSA/tree/main/0077-combinations/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
