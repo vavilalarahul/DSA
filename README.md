@@ -346,6 +346,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/vavilalarahul/DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
@@ -358,6 +359,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/vavilalarahul/DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0077-combinations](https://github.com/vavilalarahul/DSA/tree/main/0077-combinations/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
