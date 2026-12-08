@@ -399,6 +399,7 @@
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/vavilalarahul/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2305-fair-distribution-of-cookies](https://github.com/vavilalarahul/DSA/tree/main/2305-fair-distribution-of-cookies/) | Medium |
@@ -416,6 +417,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/vavilalarahul/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2597-the-number-of-beautiful-subsets](https://github.com/vavilalarahul/DSA/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 ## Sorting
@@ -430,9 +432,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/vavilalarahul/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
