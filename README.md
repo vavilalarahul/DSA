@@ -351,6 +351,7 @@
 | [0046-permutations](https://github.com/vavilalarahul/DSA/tree/main/0046-permutations/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/vavilalarahul/DSA/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 | [2305-fair-distribution-of-cookies](https://github.com/vavilalarahul/DSA/tree/main/2305-fair-distribution-of-cookies/) | Medium |
 | [2597-the-number-of-beautiful-subsets](https://github.com/vavilalarahul/DSA/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
@@ -395,6 +396,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [2305-fair-distribution-of-cookies](https://github.com/vavilalarahul/DSA/tree/main/2305-fair-distribution-of-cookies/) | Medium |
 | [2597-the-number-of-beautiful-subsets](https://github.com/vavilalarahul/DSA/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 ## Bitmask
