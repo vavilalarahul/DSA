@@ -354,6 +354,7 @@
 | [0118-pascals-triangle](https://github.com/vavilalarahul/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/vavilalarahul/DSA/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [0518-coin-change-ii](https://github.com/vavilalarahul/DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
 | [2305-fair-distribution-of-cookies](https://github.com/vavilalarahul/DSA/tree/main/2305-fair-distribution-of-cookies/) | Medium |
@@ -406,6 +407,7 @@
 | [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
 | [0338-counting-bits](https://github.com/vavilalarahul/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [0518-coin-change-ii](https://github.com/vavilalarahul/DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1025-divisor-game](https://github.com/vavilalarahul/DSA/tree/main/1025-divisor-game/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/vavilalarahul/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -462,4 +464,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/vavilalarahul/DSA/tree/main/1025-divisor-game/) | Easy |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0518-coin-change-ii](https://github.com/vavilalarahul/DSA/tree/main/0518-coin-change-ii/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0518-coin-change-ii](https://github.com/vavilalarahul/DSA/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
