@@ -363,6 +363,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
+| [0091-decode-ways](https://github.com/vavilalarahul/DSA/tree/main/0091-decode-ways/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -402,6 +403,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0091-decode-ways](https://github.com/vavilalarahul/DSA/tree/main/0091-decode-ways/) | Medium |
 | [0118-pascals-triangle](https://github.com/vavilalarahul/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
