@@ -352,6 +352,7 @@
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0118-pascals-triangle](https://github.com/vavilalarahul/DSA/tree/main/0118-pascals-triangle/) | Easy |
+| [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/vavilalarahul/DSA/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
@@ -402,6 +403,7 @@
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/vavilalarahul/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
 | [0338-counting-bits](https://github.com/vavilalarahul/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0509-fibonacci-number](https://github.com/vavilalarahul/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
