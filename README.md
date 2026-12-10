@@ -363,12 +363,14 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/vavilalarahul/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0091-decode-ways](https://github.com/vavilalarahul/DSA/tree/main/0091-decode-ways/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/vavilalarahul/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/vavilalarahul/DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/vavilalarahul/DSA/tree/main/0046-permutations/) | Medium |
@@ -404,6 +406,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/vavilalarahul/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/vavilalarahul/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0091-decode-ways](https://github.com/vavilalarahul/DSA/tree/main/0091-decode-ways/) | Medium |
@@ -477,4 +480,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0518-coin-change-ii](https://github.com/vavilalarahul/DSA/tree/main/0518-coin-change-ii/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/vavilalarahul/DSA/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
