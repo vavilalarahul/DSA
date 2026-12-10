@@ -1,23 +1,20 @@
 class Solution {
 public:
-    vector<vector<int>> result;
-    void solve(int start,int n,int k,vector<int> temp){
-        if(k == 0){
-            result.push_back(temp);
+    vector<vector<int>> ans;
+    void solve(int n,int k,int start,vector<int> temp){
+        if(temp.size() == k){
+            ans.push_back(temp);
             return;
         }
-        if(start > n){
-            return;
-        }
-        for(int i =start;i <= n;i++){
+        for(int i = start;i <= n;i++){
             temp.push_back(i);
-            solve(i+1,n,k - 1,temp);
+            solve(n,k,i+1,temp);
             temp.pop_back();
         }
     }
     vector<vector<int>> combine(int n, int k) {
         vector<int> temp;
-        solve(1,n,k,temp);
-        return result;
+        solve(n,k,1,temp);
+        return ans;
     }
 };
