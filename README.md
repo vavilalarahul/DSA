@@ -350,6 +350,7 @@
 | [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/vavilalarahul/DSA/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/vavilalarahul/DSA/tree/main/0053-maximum-subarray/) | Medium |
+| [0078-subsets](https://github.com/vavilalarahul/DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0118-pascals-triangle](https://github.com/vavilalarahul/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0198-house-robber](https://github.com/vavilalarahul/DSA/tree/main/0198-house-robber/) | Medium |
@@ -372,6 +373,7 @@
 | [0040-combination-sum-ii](https://github.com/vavilalarahul/DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/vavilalarahul/DSA/tree/main/0046-permutations/) | Medium |
 | [0077-combinations](https://github.com/vavilalarahul/DSA/tree/main/0077-combinations/) | Medium |
+| [0078-subsets](https://github.com/vavilalarahul/DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/vavilalarahul/DSA/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/vavilalarahul/DSA/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/vavilalarahul/DSA/tree/main/0491-non-decreasing-subsequences/) | Medium |
@@ -390,6 +392,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/vavilalarahul/DSA/tree/main/0078-subsets/) | Medium |
 | [0338-counting-bits](https://github.com/vavilalarahul/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0491-non-decreasing-subsequences](https://github.com/vavilalarahul/DSA/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0980-unique-paths-iii](https://github.com/vavilalarahul/DSA/tree/main/0980-unique-paths-iii/) | Hard |
