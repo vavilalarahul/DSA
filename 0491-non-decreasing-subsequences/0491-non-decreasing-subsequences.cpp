@@ -1,43 +1,29 @@
-
 class Solution {
-    int n;
-
-    void backtrack(vector<int>& nums, int idx,
-                   vector<int>& curr,
-                   vector<vector<int>>& result) {
-
-        if(curr.size() >= 2) {
-            result.push_back(curr);
+public:
+    vector<vector<int>> ans;
+    void solve(vector<int>& nums,int start,vector<int> temp){
+        if(temp.size() >= 2){
+            ans.push_back(temp);
+            
         }
-
-        unordered_set<int> st;
-
-        for(int i = idx; i < n; i++) {
-
-            if((curr.empty() || nums[i] >= curr.back()) &&
-                st.find(nums[i]) == st.end()) {
-
-                curr.push_back(nums[i]);
-
-                backtrack(nums, i+1, curr, result);
-
-                curr.pop_back();
-
-                st.insert(nums[i]);
+        unordered_set<int> used;
+        for(int i =start;i < nums.size();i++){
+            if(!temp.empty() && nums[i] < temp.back()){
+                continue;
             }
+            if(used.count(nums[i])){
+                continue;
+            }
+            used.insert(nums[i]);
+            temp.push_back(nums[i]);
+            solve(nums,i+1,temp);
+            temp.pop_back();
+
         }
     }
-
-public:
     vector<vector<int>> findSubsequences(vector<int>& nums) {
-
-        n = nums.size();
-
-        vector<vector<int>> result;
-        vector<int> curr;
-
-        backtrack(nums, 0, curr, result);
-
-        return result;
+        vector<int> temp;
+        solve(nums,0,temp);
+        return ans;
     }
 };
